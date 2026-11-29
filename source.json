@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.5",
-          "buildVersion": "34",
-          "date": "2026-11-29T23:31:31Z",
-          "localizedDescription": "feat(ios): read questions aloud with an on-device neural voice",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.5/TestEngine.ipa",
-          "size": 1817671,
+          "version": "1.0.6",
+          "buildVersion": "35",
+          "date": "2026-11-29T23:32:29Z",
+          "localizedDescription": "fix(ios): actually declare background audio so reading continues when locked",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.6/TestEngine.ipa",
+          "size": 1817695,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.5",
-      "versionDate": "2026-11-29T23:31:31Z",
-      "versionDescription": "feat(ios): read questions aloud with an on-device neural voice",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.5/TestEngine.ipa",
-      "size": 1817671
+      "version": "1.0.6",
+      "versionDate": "2026-11-29T23:32:29Z",
+      "versionDescription": "fix(ios): actually declare background audio so reading continues when locked",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.6/TestEngine.ipa",
+      "size": 1817695
     }
   ],
   "news": []
