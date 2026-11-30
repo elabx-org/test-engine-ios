@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.6",
-          "buildVersion": "35",
-          "date": "2026-11-29T23:32:29Z",
-          "localizedDescription": "fix(ios): actually declare background audio so reading continues when locked",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.6/TestEngine.ipa",
-          "size": 1817695,
+          "version": "1.0.7",
+          "buildVersion": "36",
+          "date": "2026-11-30T00:10:09Z",
+          "localizedDescription": "feat(ios): Apple or Natural voice; British pronunciation for UK voices",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.7/TestEngine.ipa",
+          "size": 1835968,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.6",
-      "versionDate": "2026-11-29T23:32:29Z",
-      "versionDescription": "fix(ios): actually declare background audio so reading continues when locked",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.6/TestEngine.ipa",
-      "size": 1817695
+      "version": "1.0.7",
+      "versionDate": "2026-11-30T00:10:09Z",
+      "versionDescription": "feat(ios): Apple or Natural voice; British pronunciation for UK voices",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.7/TestEngine.ipa",
+      "size": 1835968
     }
   ],
   "news": []
