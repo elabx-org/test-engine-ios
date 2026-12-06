@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.14",
-          "buildVersion": "59",
-          "date": "2026-12-04T12:44:09Z",
-          "localizedDescription": "Marked study: continue where you left off, or start over. Answers in the marked study now show right or wrong in the grid.",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.14/TestEngine.ipa",
-          "size": 2150578,
+          "version": "1.0.15",
+          "buildVersion": "62",
+          "date": "2026-12-06T00:07:14Z",
+          "localizedDescription": "Revise by scenario: each exam's rules by scenario, and a short version of every question (problem, key, trap and why) in Revise, Study and results. The repeated scenario paragraph folds into the scenario card.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.15/TestEngine.ipa",
+          "size": 2223667,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.14",
-      "versionDate": "2026-12-04T12:44:09Z",
-      "versionDescription": "Marked study: continue where you left off, or start over. Answers in the marked study now show right or wrong in the grid.",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.14/TestEngine.ipa",
-      "size": 2150578
+      "version": "1.0.15",
+      "versionDate": "2026-12-06T00:07:14Z",
+      "versionDescription": "Revise by scenario: each exam's rules by scenario, and a short version of every question (problem, key, trap and why) in Revise, Study and results. The repeated scenario paragraph folds into the scenario card.",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.15/TestEngine.ipa",
+      "size": 2223667
     }
   ],
   "news": []
