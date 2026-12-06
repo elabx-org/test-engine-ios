@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.15",
-          "buildVersion": "62",
-          "date": "2026-12-06T00:07:14Z",
-          "localizedDescription": "Revise by scenario: each exam's rules by scenario, and a short version of every question (problem, key, trap and why) in Revise, Study and results. The repeated scenario paragraph folds into the scenario card.",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.15/TestEngine.ipa",
-          "size": 2223667,
+          "version": "1.0.16",
+          "buildVersion": "65",
+          "date": "2026-12-06T02:13:06Z",
+          "localizedDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
+          "size": 2228541,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.15",
-      "versionDate": "2026-12-06T00:07:14Z",
-      "versionDescription": "Revise by scenario: each exam's rules by scenario, and a short version of every question (problem, key, trap and why) in Revise, Study and results. The repeated scenario paragraph folds into the scenario card.",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.15/TestEngine.ipa",
-      "size": 2223667
+      "version": "1.0.16",
+      "versionDate": "2026-12-06T02:13:06Z",
+      "versionDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
+      "size": 2228541
     }
   ],
   "news": []
