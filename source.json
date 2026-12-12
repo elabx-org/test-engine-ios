@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.17",
-          "buildVersion": "72",
-          "date": "2026-12-12T00:54:28Z",
-          "localizedDescription": "Revise by test objective: your score report's objectives, weakest first, with your progress since. New All / Marked / Not marked choice when you study, quiz or revise.",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.17/TestEngine.ipa",
-          "size": 2283767,
+          "version": "1.0.18",
+          "buildVersion": "73",
+          "date": "2026-12-12T01:10:29Z",
+          "localizedDescription": "Study button on a test now lets you pick All, Marked or Not marked before you start. Session settings: the question choice has a heading and the counts no longer get cut off.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.18/TestEngine.ipa",
+          "size": 2288429,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.17",
-      "versionDate": "2026-12-12T00:54:28Z",
-      "versionDescription": "Revise by test objective: your score report's objectives, weakest first, with your progress since. New All / Marked / Not marked choice when you study, quiz or revise.",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.17/TestEngine.ipa",
-      "size": 2283767
+      "version": "1.0.18",
+      "versionDate": "2026-12-12T01:10:29Z",
+      "versionDescription": "Study button on a test now lets you pick All, Marked or Not marked before you start. Session settings: the question choice has a heading and the counts no longer get cut off.",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.18/TestEngine.ipa",
+      "size": 2288429
     }
   ],
   "news": []
