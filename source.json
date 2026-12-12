@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.16",
-          "buildVersion": "65",
-          "date": "2026-12-06T02:13:06Z",
-          "localizedDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
-          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
-          "size": 2228541,
+          "version": "1.0.17",
+          "buildVersion": "72",
+          "date": "2026-12-12T00:54:28Z",
+          "localizedDescription": "Revise by test objective: your score report's objectives, weakest first, with your progress since. New All / Marked / Not marked choice when you study, quiz or revise.",
+          "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.17/TestEngine.ipa",
+          "size": 2283767,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.16",
-      "versionDate": "2026-12-06T02:13:06Z",
-      "versionDescription": "Still tricky: marked questions you get wrong again are collected into their own short study, until you get them right twice in a row.",
-      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.16/TestEngine.ipa",
-      "size": 2228541
+      "version": "1.0.17",
+      "versionDate": "2026-12-12T00:54:28Z",
+      "versionDescription": "Revise by test objective: your score report's objectives, weakest first, with your progress since. New All / Marked / Not marked choice when you study, quiz or revise.",
+      "downloadURL": "https://github.com/elabx-org/test-engine-ios/releases/download/v1.0.17/TestEngine.ipa",
+      "size": 2283767
     }
   ],
   "news": []
